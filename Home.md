@@ -1,1 +1,2 @@
-Welcome to the kadai-tasklist wiki!
+tasklist
+テックアカデミー課題で制作した課題リストのwebアプリです。
